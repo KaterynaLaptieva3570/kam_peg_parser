@@ -1,0 +1,8 @@
+[package]
+name = "parser_kma"
+version = "0.1.0"
+edition = "2024"
+description = "My first parser with peg"
+
+[dependencies]
+peg = "0.8.5"

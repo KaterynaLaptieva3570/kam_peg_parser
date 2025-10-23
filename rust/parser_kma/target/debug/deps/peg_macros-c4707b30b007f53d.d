@@ -1,0 +1,10 @@
+/Users/katerynalaptieva/Desktop/rust/parser_kma/target/debug/deps/peg_macros-c4707b30b007f53d.d: /Users/katerynalaptieva/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/peg-macros-0.8.5/lib.rs /Users/katerynalaptieva/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/peg-macros-0.8.5/analysis.rs /Users/katerynalaptieva/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/peg-macros-0.8.5/ast.rs /Users/katerynalaptieva/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/peg-macros-0.8.5/grammar.rs /Users/katerynalaptieva/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/peg-macros-0.8.5/tokens.rs /Users/katerynalaptieva/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/peg-macros-0.8.5/translate.rs
+
+/Users/katerynalaptieva/Desktop/rust/parser_kma/target/debug/deps/libpeg_macros-c4707b30b007f53d.dylib: /Users/katerynalaptieva/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/peg-macros-0.8.5/lib.rs /Users/katerynalaptieva/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/peg-macros-0.8.5/analysis.rs /Users/katerynalaptieva/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/peg-macros-0.8.5/ast.rs /Users/katerynalaptieva/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/peg-macros-0.8.5/grammar.rs /Users/katerynalaptieva/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/peg-macros-0.8.5/tokens.rs /Users/katerynalaptieva/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/peg-macros-0.8.5/translate.rs
+
+/Users/katerynalaptieva/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/peg-macros-0.8.5/lib.rs:
+/Users/katerynalaptieva/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/peg-macros-0.8.5/analysis.rs:
+/Users/katerynalaptieva/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/peg-macros-0.8.5/ast.rs:
+/Users/katerynalaptieva/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/peg-macros-0.8.5/grammar.rs:
+/Users/katerynalaptieva/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/peg-macros-0.8.5/tokens.rs:
+/Users/katerynalaptieva/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/peg-macros-0.8.5/translate.rs:
