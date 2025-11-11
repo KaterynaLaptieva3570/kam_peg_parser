@@ -1,0 +1,8 @@
+/Users/katerynalaptieva/Desktop/expression_parser-main/target/debug/deps/utf8parse-9790ac116b35a7cc.d: /Users/katerynalaptieva/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/utf8parse-0.2.2/src/lib.rs /Users/katerynalaptieva/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/utf8parse-0.2.2/src/types.rs
+
+/Users/katerynalaptieva/Desktop/expression_parser-main/target/debug/deps/libutf8parse-9790ac116b35a7cc.rlib: /Users/katerynalaptieva/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/utf8parse-0.2.2/src/lib.rs /Users/katerynalaptieva/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/utf8parse-0.2.2/src/types.rs
+
+/Users/katerynalaptieva/Desktop/expression_parser-main/target/debug/deps/libutf8parse-9790ac116b35a7cc.rmeta: /Users/katerynalaptieva/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/utf8parse-0.2.2/src/lib.rs /Users/katerynalaptieva/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/utf8parse-0.2.2/src/types.rs
+
+/Users/katerynalaptieva/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/utf8parse-0.2.2/src/lib.rs:
+/Users/katerynalaptieva/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/utf8parse-0.2.2/src/types.rs:
